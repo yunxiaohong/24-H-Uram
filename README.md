@@ -24,7 +24,6 @@ D:\Code\电赛24H\SmartCar_F103\
 │  └─ CMSIS\                # CMSIS 头文件与 STM32F1 设备头文件
 ├─ build\                   # Makefile 构建输出（当前还含 build\debug\）
 ├─ .git\                    # Git 版本控制元数据（如已初始化仓库；不参与构建）
-├─ .vscode\                 # VS Code IntelliSense、任务、调试配置
 ├─ Makefile                 # CubeMX 生成的 GNU Make 构建文件
 ├─ STM32F103xx_FLASH.ld     # 链接脚本
 ├─ startup_stm32f103xb.s    # GNU 汇编启动文件
