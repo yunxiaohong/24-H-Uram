@@ -1,6 +1,7 @@
 # SmartCar_F103 工程 README
 
-本文档按工程当前实际文件整理：`SmartCar_F103.ioc`、`Core/Inc/main.h`、`Core/Src/gpio.c`、`Core/Src/tim.c`、`Core/Src/adc.c`、`Core/Src/i2c.c`、`Core/Src/usart.c`、`Core/Src/main.c`、`Core/Src/stm32f1xx_it.c`、`Makefile`、`STM32F103xx_FLASH.ld` 以及根目录的 OpenOCD/VS Code 配置。除特别标注“示例”或“待用户添加”的内容外，数值均与生成代码一致。
+我就一个大一新手，实在是写不太来东西，这篇README很多都是AI辅助生成的，我也在慢慢学习，虽然现在已经是AI的时代了，但是总还是需要学习、试错~~目前项目只是一个点灯的水平~~
+![车车美图](img/car.jpg)
 
 ## 1. 工程简介
 
