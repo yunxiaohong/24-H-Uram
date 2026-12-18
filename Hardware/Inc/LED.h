@@ -6,4 +6,6 @@ enum LED
     LED2
 };
 void LED_ON(enum LED which);
+void LED_OFF(enum LED which);
+void LED_Turn(enum LED which);
 #endif

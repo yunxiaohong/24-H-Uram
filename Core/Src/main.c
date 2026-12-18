@@ -23,6 +23,7 @@
 #include "tim.h"
 #include "usart.h"
 #include "gpio.h"
+#include "LED.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -101,6 +102,7 @@ int main(void)
   /* USER CODE BEGIN 2 */
   // 点亮状态灯
   HAL_GPIO_WritePin(GPIOC, GPIO_PIN_13, GPIO_PIN_RESET);
+  // systick初始化
 
   /* USER CODE END 2 */
 
@@ -111,6 +113,15 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+    // 系统存活闪烁
+    if (HAL_GetTick() % 1000U < 500U)
+    {
+      LED_ON(LED1);
+    }
+    else
+    {
+      LED_OFF(LED1);
+    }
   }
   /* USER CODE END 3 */
 }
